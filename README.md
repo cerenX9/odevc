@@ -1,6 +1,6 @@
 # Kısa Manav Uygulaması (`ManavApp`)
 
-Hafta 4, 5, 6 ve 7 C# ders konularını kapsayan **yalnızca 2 kod dosyalık** sade bir .NET 9 konsol uygulamasıdır.
+.
 
 ## Proje Dosyaları
 
